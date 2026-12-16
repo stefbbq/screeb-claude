@@ -1,0 +1,21 @@
+{
+  "name": "emotional-support-screeb",
+  "displayName": "Emotional Support Screeb",
+  "version": "0.5.0",
+  "description": "Find your next Destiny 2 unlock, check Guardian Rank objectives, compare loot and plan loadouts from your vault.",
+  "author": {
+    "name": "stefbbq"
+  },
+  "homepage": "https://emotional-support-screeb.stefbbq.workers.dev/",
+  "license": "LicenseRef-Proprietary",
+  "icon": "./assets/screeb-v6.png",
+  "supportUrl": "https://emotional-support-screeb.stefbbq.workers.dev/support",
+  "privacyPolicyUrl": "https://emotional-support-screeb.stefbbq.workers.dev/privacy",
+  "termsOfServiceUrl": "https://emotional-support-screeb.stefbbq.workers.dev/terms",
+  "mcpServers": {
+    "screeb": {
+      "type": "http",
+      "url": "https://emotional-support-screeb.stefbbq.workers.dev/mcp"
+    }
+  }
+}
